@@ -5,3 +5,8 @@
 
 ### Minhas tecnologias
 - HTML, CSS, JS
+
+### Hobbies
+- Andar de bike
+- Jogar
+- Tocar violão
